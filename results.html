@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Match Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">⚡ SportX</div>
+
+    <div class="menu">
+        <a href="/">Matches</a>
+        <a href="/">Teams</a>
+        <a href="/">Players</a>
+        <a href="/">Statistics</a>
+    </div>
+
+</nav>
+
+
+<section class="result-page">
+
+    <a class="back" href="/">
+        ← Back to Matches
+    </a>
+
+
+    <p class="small">
+        MATCH RESULT
+    </p>
+
+    <h1>Final Score</h1>
+
+
+    <div class="result-card">
+
+        <div class="winner">
+            🏆 MATCH RESULT
+        </div>
+
+
+        <div class="score">
+
+            <div>
+
+                <div class="big-logo">
+                    {{ match.logo1 }}
+                </div>
+
+                <h2>
+                    {{ match.team1 }}
+                </h2>
+
+                <strong>{{ match.score1 }}</strong>
+
+            </div>
+
+
+            <div class="result-vs">
+                VS
+            </div>
+
+
+            <div>
+
+                <div class="big-logo">
+                    {{ match.logo2 }}
+                </div>
+
+                <h2>
+                    {{ match.team2 }}
+                </h2>
+
+                <strong>{{ match.score2 }}</strong>
+
+            </div>
+           
+
+        </div>
+
+
+        <div class="winner-text">
+
+            🏆 {{ match.team1 }} {{ match.winner }} won by {{ match.wons }} runs
+
+
+
+        </div>
+
+    </div>
+
+
+    <h2 class="statistics-title">
+        Match Statistics
+    </h2>
+
+
+    <div class="stats">
+
+        <div>
+            🏏
+            <p>Top Player</p>
+            <strong>{{ match.top_player }}</strong>
+        </div>
+
+        <div>
+            🔥
+            <p>Runs</p>
+            <strong>{{ match.runs }}</strong>
+        </div>
+
+        <div>
+            📍
+            <p>Venue</p>
+            <strong>{{ match.venue }}</strong>
+        </div>
+
+        <div>
+            🏆
+            <p>Status</p>
+            <strong>Completed</strong>
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    ⚡ SportX
+
+</footer>
+
+</body>
+
+</html>
